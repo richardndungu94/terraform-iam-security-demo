@@ -6,7 +6,7 @@
 ![Security](https://img.shields.io/badge/Security-Hardened-green)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 
-> A production-ready Terraform project demonstrating IAM security best practices, least-privilege access, and secure EC2-to-S3 communication **without hardcoded credentials**.
+> Terraform project demonstrating IAM security best practices, least-privilege access, and secure EC2-to-S3 communication **without hardcoded credentials**.
 
 ## Table of Contents
 
