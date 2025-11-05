@@ -490,9 +490,9 @@ After completing this project, you'll understand:
 
 ---
 
-## Interview Talking Points
+## Final thoughts on the project
 
-Use this project to demonstrate your security knowledge:
+**why the project?**
 
 > "I built this Terraform project to showcase IAM security best practices. Instead of hardcoding AWS credentials, I used IAM roles with instance profiles for automatic credential rotation. I implemented least-privilege access using custom IAM policies that restrict the EC2 instance to only the specific S3 bucket it needs, and enforced HTTPS-only communication through a policy condition. I also enabled encryption at rest for both S3 and EBS, configured S3 access logging for audit trails, and enforced IMDSv2 to prevent SSRF attacks. The security groups follow the principle of least exposure, allowing SSH only from my admin IP, not 0.0.0.0/0. I validated the security posture using tfsec scanning before deployment."
 
